@@ -1,3 +1,6 @@
+use crate::state::CalResult;
+use anchor_lang::prelude::*;
+
 #[derive(Accounts)]
 pub struct Add<'info> {
     #[account(mut)]

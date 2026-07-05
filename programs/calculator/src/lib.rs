@@ -1,6 +1,10 @@
 use anchor_lang::prelude::*;
 
-use crate::{add, initialize};
+pub mod instructions;
+pub mod state;
+
+use instructions::*;
+
 declare_id!("6XdbqGsnhtrrVgmqDEmu3mBt9kbht9UTmJCtT2SpdUiy");
 
 #[program]
@@ -16,6 +20,13 @@ pub mod calculator {
         msg!("Greetings from: {:?}", ctx.program_id);
 
         add::handler(ctx, num1, num2)?;
+        Ok(())
+    }
+
+    pub fn sub(ctx: Context<Sub>, num1: u8, num2: u8) -> Result<()> {
+        msg!("Greetings from: {:?}", ctx.program_id);
+
+        sub::handler(ctx, num1, num2)?;
         Ok(())
     }
 }

@@ -1,4 +1,5 @@
-use crate::CalResult;
+use crate::state::CalResult;
+use anchor_lang::prelude::*;
 
 #[derive(Accounts)]
 pub struct Initialize<'info> {
