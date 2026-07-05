@@ -7,7 +7,7 @@ pub struct Initialize<'info> {
     #[account(
         init,
         payer=user,
-        space = 8 + CalResult::INIT_SPACE,
+        space = 8 + 1+32,
     )]
     pub calc_account: Account<'info, CalResult>,
     pub system_program: Program<'info, System>,

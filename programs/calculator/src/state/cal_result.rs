@@ -1,5 +1,5 @@
 #[account]
-pub struct calResult {
+pub struct CalResult {
     pub result: u8,
-    pub payer: PubKey,
+    pub payer: Pukey,
 }

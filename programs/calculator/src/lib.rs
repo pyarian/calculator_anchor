@@ -12,13 +12,10 @@ pub mod calculator {
         Ok(())
     }
 
-    pub fn add(ctx: Context<Add>) -> Result<()> {
+    pub fn add(ctx: Context<Add>, num1: u8, num2: u8) -> Result<()> {
         msg!("Greetings from: {:?}", ctx.program_id);
 
-        add::handler(ctx, 5, 10)?;
+        add::handler(ctx, num1, num2)?;
         Ok(())
     }
 }
-
-#[derive(Accounts)]
-pub struct Initialize {}
